@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monsoon Derby — Rain City Rovers vs Harbour Lights</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1220; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         font-family: "Segoe UI", system-ui, sans-serif; }
+  #wrap { position: relative; line-height: 0; }
+  canvas { display: block; background: #123f2a; max-width: 100vw;
+           max-height: 100vh; width: auto; height: auto; }
+  #status { position: absolute; left: -9999px; top: auto; width: 1px;
+            height: 1px; overflow: hidden; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <p id="status" role="status">Monsoon Derby: a five-a-side soccer match in heavy rain.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
